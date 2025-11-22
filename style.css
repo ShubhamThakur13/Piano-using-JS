@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+img {
+  transform: translate(-50%, -50%);
+  cursor: none;
+}
+
+main {
+  width: 100%;
+  height: 100%;
+  background-color: black;
+}
+main .top {
+  width: 100%;
+}
+main .top .upper-bars {
+  width: 100%;
+  display: flex;
+  gap: 0.6rem;
+  position: absolute;
+  top: -4%;
+}
+main .top .upper-bars .bar1 {
+  margin-left: 2rem;
+  width: 40px;
+  height: 250px;
+  background-color: #333;
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+  z-index: 10;
+}
+main .top .upper-bars .bar2 {
+  width: 40px;
+  height: 250px;
+  background-color: #333;
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+  z-index: 10;
+}
+main .top .upper-bars .bar10 {
+  margin-left: 3rem;
+  width: 40px;
+  height: 250px;
+  background-color: #333;
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+  z-index: 10;
+}
+main .top .upper-bars .bar11 {
+  width: 40px;
+  height: 250px;
+  background-color: #333;
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+  z-index: 10;
+}
+main .top .upper-bars .bar12, main .top .upper-bars .bar36, main .top .upper-bars .bar37, main .top .upper-bars .bar38, main .top .upper-bars .bar39, main .top .upper-bars .bar40, main .top .upper-bars .bar41, main .top .upper-bars .bar42, main .top .upper-bars .bar43, main .top .upper-bars .bar44, main .top .upper-bars .bar45, main .top .upper-bars .bar46, main .top .upper-bars .bar47, main .top .upper-bars .bar48, main .top .upper-bars .bar49, main .top .upper-bars .bar50, main .top .upper-bars .bar51 {
+  width: 40px;
+  height: 250px;
+  background-color: #333;
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+  z-index: 10;
+}
+main .top .upper-bars .bar36, main .top .upper-bars .bar38, main .top .upper-bars .bar41, main .top .upper-bars .bar43, main .top .upper-bars .bar46, main .top .upper-bars .bar48, main .top .upper-bars .bar51 {
+  margin-left: 3.2rem;
+}
+main .top .down-bars {
+  width: 100%;
+  display: flex;
+  position: absolute;
+  top: -4%;
+  z-index: 5;
+}
+main .top .down-bars .bar3 {
+  background-color: #fff;
+  width: 50px;
+  height: 350px;
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+  border: 1px solid #333;
+}
+main .top .down-bars .bar4 {
+  background-color: #fff;
+  width: 50px;
+  height: 350px;
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+  border: 1px solid #333;
+}
+main .top .down-bars .bar5 {
+  background-color: #fff;
+  width: 50px;
+  height: 350px;
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+  border: 1px solid #333;
+}
+main .top .down-bars .bar6 {
+  background-color: #fff;
+  width: 50px;
+  height: 350px;
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+  border: 1px solid #333;
+}
+main .top .down-bars .bar7 {
+  background-color: #fff;
+  width: 50px;
+  height: 350px;
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+  border: 1px solid #333;
+}
+main .top .down-bars .bar8 {
+  background-color: #fff;
+  width: 50px;
+  height: 350px;
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+  border: 1px solid #333;
+}
+main .top .down-bars .bar9, main .top .down-bars .bar13, main .top .down-bars .bar14, main .top .down-bars .bar15, main .top .down-bars .bar16, main .top .down-bars .bar17, main .top .down-bars .bar18, main .top .down-bars .bar19, main .top .down-bars .bar20, main .top .down-bars .bar21, main .top .down-bars .bar22, main .top .down-bars .bar23, main .top .down-bars .bar24, main .top .down-bars .bar25, main .top .down-bars .bar26, main .top .down-bars .bar27, main .top .down-bars .bar28, main .top .down-bars .bar29, main .top .down-bars .bar30, main .top .down-bars .bar31, main .top .down-bars .bar31, main .top .down-bars .bar32, main .top .down-bars .bar33, main .top .down-bars .bar34, main .top .down-bars .bar35 {
+  background-color: #fff;
+  width: 50px;
+  height: 350px;
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+  border: 1px solid #333;
+}
+main .bottom {
+  width: 100%;
+  scale: 1;
+  position: relative;
+}
+
+.bar1:active {
+  scale: 0.95;
+}/*# sourceMappingURL=style.css.map */
